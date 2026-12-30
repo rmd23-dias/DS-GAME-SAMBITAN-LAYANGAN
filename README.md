@@ -1,20 +1,22 @@
 # DS GAME — Sambitan Layangan (2 Player)
 
-Local-versus kite cutting game prototype, planned for PS4 development.
+Local-versus Indonesian kite-cutting duel prototype, planned as a foundation for PS4 game development.
 
-## Features
+## Current prototype features
+- Animated canvas arena with sky, field, kite tails, kite strings and wind ambience
 - Two-player local duel
-- Character selection and kite selection
-- Stamina meter; full stamina unlocks a special move
-- Dynamic Indonesian text commentator
-- Score and rematch
-- Keyboard controls: P1 F/G, P2 K/L (movement with A/D and arrows)
+- Character and kite selection
+- Stamina meter; special move available at full stamina
+- Dynamic Indonesian commentator text and optional browser speech synthesis voice
+- Scoring, cut-hit visual effects, winner overlay and rematch
+- Keyboard: P1 A/D move, F pull, G special; P2 Left/Right move, K pull, L special
+- Responsive UI for desktop and mobile browser
 
 ## Play
-Open index.html in a desktop browser. No dependencies/server required.
+Open `index.html` in a modern browser. No external libraries or server required. Speech synthesis depends on browser/device support and Indonesian voice availability.
 
 ## PS4 status
-This is a playable browser prototype, not a PS4 PKG yet. A native PS4 build requires a compatible engine/toolchain, platform access and hardware testing.
+This is an enhanced browser prototype, not a PS4 PKG or native PS4 build. A native port needs a suitable engine and platform toolchain, plus testing on compatible hardware. The browser prototype is a gameplay/design starting point.
 
 ## Roadmap
-Prototype gameplay → art/audio/voice commentator → engine port → platform build and testing.
+Gameplay refinement → custom character/kite art and animation → recorded commentator/audio → engine port → platform build and testing.
